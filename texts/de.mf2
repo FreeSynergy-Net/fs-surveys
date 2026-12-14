@@ -1,3 +1,3 @@
-# Worte des Umfragen-Programms (Unicode MessageFormat 2). Quelle der Wahrheit; `fs-release pack-texts` packt sie. Nur die Programmworte; es gibt noch keine Forms.
+# Words of the surveys program (Unicode MessageFormat 2), source of truth; `fs-release pack-texts` packs them. Program words only; there are no forms yet.
 surveys-title = FreeSynergy Umfragen
 surveys-description = Fragen stellen, Antworten sammeln und gemeinsam entscheiden.

@@ -9,7 +9,7 @@ version = "0.0.1"
 skeleton = "0.1.0"
 capability = "surveys"
 categories = ["Office", "Network"]
-summary = { en = "Surveys and decisions", de = "Umfragen und Beschluesse" }
+summary = { en = "Surveys and decisions", de = "Umfragen und Beschlüsse" }
 description = { en = "Ask questions, collect answers and decide together.", de = "Fragen stellen, Antworten sammeln und gemeinsam entscheiden." }
 
 # Module survey (repo fs-module-survey): questions, answers, ballot box, results.
