@@ -1,0 +1,37 @@
+# Blueprint of fs-surveys (schema 2). Description-only package (rule 12: a program holds descriptions only).
+# State 14.12.2026: skeleton. Nothing is visible yet and there is no forms/ directory: the module survey has no forms file,
+# and the interfaces (next/0.7.0) have the capability topic `surveys` but NO survey.* / decision.* command keys yet (0.7.1, additive, c3). See CHECKLIST.md.
+schema = 2
+
+[program]
+name = "surveys"
+version = "0.0.1"
+skeleton = "0.1.0"
+capability = "surveys"
+categories = ["Office", "Network"]
+summary = { en = "Surveys and decisions", de = "Umfragen und Beschluesse" }
+description = { en = "Ask questions, collect answers and decide together.", de = "Fragen stellen, Antworten sammeln und gemeinsam entscheiden." }
+
+# Module survey (repo fs-module-survey): questions, answers, ballot box, results.
+# Main head 0bff6be (no tag, no forms file). Rev left open until the module is tagged:
+# rev = "0bff6be"
+[[module]]
+name = "survey"
+kind = "standard"
+version = "0.0.0"
+
+# Module decision (repo fs-module-decision): decision kinds, link to tasks.
+# Main head bf47480 (v0.0.1). Rev left open:
+# rev = "bf47480"
+[[module]]
+name = "decision"
+kind = "standard"
+version = "0.0.1"
+
+# Lib tally (repo fs-lib-tally, crate fs-tally): counting procedures.
+# Main head 413d43d. Rev left open:
+# rev = "413d43d"
+[[module]]
+name = "tally"
+kind = "lib"
+version = "0.0.0"

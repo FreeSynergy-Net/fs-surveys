@@ -1,0 +1,3 @@
+# Words of the surveys program (Unicode MessageFormat 2). Source of truth; `fs-release pack-texts` packs it. Only the program words yet; no forms exist.
+surveys-title = FreeSynergy Surveys
+surveys-description = Ask questions, collect answers and decide together.
