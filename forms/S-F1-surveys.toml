@@ -128,3 +128,113 @@ block = "partial-notice"
 [[view]]
 elem = "view:list"
 view = "list"
+
+# Interim words for the window: the host reads only [[message]] rows of the description today (the reader of text objects, texts/*.mf2, is a card in CHECKLIST.md). The text of each key stays defined in texts/; these rows copy it and end with that reader.
+
+[[message]]
+elem = "message:surveys-list-title/de"
+key = "surveys-list-title"
+lang = "de"
+text = "FreeSynergy Umfragen: Liste"
+
+[[message]]
+elem = "message:surveys-list-title/en"
+key = "surveys-list-title"
+lang = "en"
+text = "FreeSynergy Surveys: list"
+
+[[message]]
+elem = "message:menu-survey/de"
+key = "menu-survey"
+lang = "de"
+text = "Umfrage"
+
+[[message]]
+elem = "message:menu-survey/en"
+key = "menu-survey"
+lang = "en"
+text = "Survey"
+
+[[message]]
+elem = "message:menu-new/de"
+key = "menu-new"
+lang = "de"
+text = "Neu"
+
+[[message]]
+elem = "message:menu-new/en"
+key = "menu-new"
+lang = "en"
+text = "New"
+
+[[message]]
+elem = "message:menu-publish/de"
+key = "menu-publish"
+lang = "de"
+text = "Veröffentlichen"
+
+[[message]]
+elem = "message:menu-publish/en"
+key = "menu-publish"
+lang = "en"
+text = "Publish"
+
+[[message]]
+elem = "message:menu-close/de"
+key = "menu-close"
+lang = "de"
+text = "Schließen"
+
+[[message]]
+elem = "message:menu-close/en"
+key = "menu-close"
+lang = "en"
+text = "Close"
+
+[[message]]
+elem = "message:menu-reopen/de"
+key = "menu-reopen"
+lang = "de"
+text = "Wieder öffnen"
+
+[[message]]
+elem = "message:menu-reopen/en"
+key = "menu-reopen"
+lang = "en"
+text = "Reopen"
+
+[[message]]
+elem = "message:menu-archive/de"
+key = "menu-archive"
+lang = "de"
+text = "Archivieren"
+
+[[message]]
+elem = "message:menu-archive/en"
+key = "menu-archive"
+lang = "en"
+text = "Archive"
+
+[[message]]
+elem = "message:surveys-empty-title/de"
+key = "surveys-empty-title"
+lang = "de"
+text = "Keine Umfragen"
+
+[[message]]
+elem = "message:surveys-empty-title/en"
+key = "surveys-empty-title"
+lang = "en"
+text = "No surveys"
+
+[[message]]
+elem = "message:surveys-empty-text/de"
+key = "surveys-empty-text"
+lang = "de"
+text = "Lege eine an mit Umfrage, Neu."
+
+[[message]]
+elem = "message:surveys-empty-text/en"
+key = "surveys-empty-text"
+lang = "en"
+text = "Create one with Survey, New."

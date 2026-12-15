@@ -9,4 +9,6 @@ Version = tag.
 
 ## Unreleased
 
+- Interim `[[message]]` rows in the forms file so the window shows words, not keys (CHECKLIST.md has the card that removes them). Written with the help of Claude (Anthropic).
+
 - The forms description opens against the real host (starter main 0.7.0, forms 0.9.0): `scope` added to the sources, the row-open action left out (card in CHECKLIST.md). Written with the help of Claude (Anthropic).
