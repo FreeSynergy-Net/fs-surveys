@@ -22,6 +22,7 @@ elem = "source:1"
 n = 1
 contract = "survey@>=0.1.0, <0.2.0"
 type = "Survey"
+scope = "all"
 
 # Source 2: one survey with its questions (scope = the id of the opened row).
 [[source]]
@@ -29,6 +30,7 @@ elem = "source:2"
 n = 2
 contract = "survey@>=0.1.0, <0.2.0"
 type = "Survey"
+scope = "single-record"
 
 # Source 3: the result of that survey (scope = the same id).
 [[source]]
@@ -36,6 +38,7 @@ elem = "source:3"
 n = 3
 contract = "survey@>=0.1.0, <0.2.0"
 type = "Result"
+scope = "single-record"
 
 [[menu]]
 elem = "menu:0"
@@ -121,13 +124,6 @@ text = "surveys-empty-text"
 elem = "block:list/partial"
 at = "partial"
 block = "partial-notice"
-
-# A row opens the survey (source 2) and its result (source 3).
-[[action]]
-elem = "action:activate-open"
-at = "block:list/main"
-trigger = "activate"
-source = 2
 
 [[view]]
 elem = "view:list"
