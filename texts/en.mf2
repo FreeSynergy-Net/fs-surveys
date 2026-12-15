@@ -1,3 +1,12 @@
-# Words of the surveys program (Unicode MessageFormat 2). Source of truth; `fs-release pack-texts` packs it. Only the program words yet; no forms exist.
+# Words of the surveys program (Unicode MessageFormat 2). Source of truth; `fs-release pack-texts` packs it. Program words and the words of forms/S-F1-surveys.toml. Icon names: none yet.
 surveys-title = FreeSynergy Surveys
 surveys-description = Ask questions, collect answers and decide together.
+surveys-list-title = FreeSynergy Surveys: list
+menu-survey = Survey
+menu-new = New
+menu-publish = Publish
+menu-close = Close
+menu-reopen = Reopen
+menu-archive = Archive
+surveys-empty-title = No surveys
+surveys-empty-text = Create one with Survey, New.
