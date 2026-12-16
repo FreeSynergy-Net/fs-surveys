@@ -5,7 +5,7 @@ schema = 2
 
 [program]
 name = "surveys"
-version = "0.0.2"
+version = "0.0.3"
 starter_min = "0.7.0"
 skeleton = "0.1.0"
 capability = "surveys"
@@ -19,7 +19,7 @@ id = "0xef72a1e22cf4d7d2"
 provides = []
 
 [ci]
-release = "99d3ae029baa22c18b3cda4dfa4ef7e51f455b17"
+release = "9ce464edef3127c592281d25581a072a8a55dad4"
 
 # Module survey (repo fs-module-survey): questions, answers, ballot box, results.
 # Main head 30774af (no tag; forms file catalog/forms.json is on main).
