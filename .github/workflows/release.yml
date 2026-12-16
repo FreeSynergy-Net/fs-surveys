@@ -1,4 +1,4 @@
-# Release of the surveys package fs-surveys on a version tag (fs-tool-release caller, pinned): ONE noarch RPM `fs-whiteboard` (kind data, built from scaffold.toml) and one Windows MSI.
+# Release of the surveys package fs-surveys on a version tag (fs-tool-release caller, pinned): ONE noarch RPM `fs-surveys` (kind data, built from scaffold.toml) and one Windows MSI.
 # No binary, no Cargo package: the program is data (forms/, texts/) plus the modules named in scaffold.toml.
 name: release
 on:

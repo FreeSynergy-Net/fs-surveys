@@ -5,36 +5,35 @@ schema = 2
 
 [program]
 name = "surveys"
-version = "0.0.1"
+version = "0.0.2"
+starter_min = "0.7.0"
 skeleton = "0.1.0"
 capability = "surveys"
 categories = ["Office", "Network"]
 summary = { en = "Surveys and decisions", de = "Umfragen und Beschlüsse" }
 description = { en = "Ask questions, collect answers and decide together.", de = "Fragen stellen, Antworten sammeln und gemeinsam entscheiden." }
 
+[contract]
+version = "0.1"
+id = "0xef72a1e22cf4d7d2"
+provides = []
+
+[ci]
+release = "e701f1c18eb55c68d5448cda6a2c41e3fbd703da"
+
 # Module survey (repo fs-module-survey): questions, answers, ballot box, results.
 # Main head 30774af (no tag; forms file catalog/forms.json is on main).
-rev = "30774af"
 [[module]]
 name = "survey"
 kind = "standard"
-version = "0.0.0"
+version = "0.0.1"
 
 # Module decision (repo fs-module-decision): decision kinds, link to tasks.
 # Main head 19d113d.
-rev = "19d113d"
 [[module]]
 name = "decision"
 kind = "standard"
 version = "0.0.1"
-
-# Lib tally (repo fs-lib-tally, crate fs-tally): counting procedures.
-# Main head fba8c82.
-rev = "fba8c82"
-[[module]]
-name = "tally"
-kind = "lib"
-version = "0.0.0"
 
 [[type]]
 name = "Survey"
