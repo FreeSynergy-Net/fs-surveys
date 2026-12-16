@@ -10,4 +10,4 @@ Part of [FreeSynergy](https://github.com/FreeSynergy-Net). Dual licensed `MIT OR
 
 ## State
 
-Version 0.0.4 (working version, only lightly tested, may change) needs `fs-starter` 0.7.0 or newer. It opens a first window (survey list, one survey and its result) with sample data only: the block `detail` is not in the host's component contract yet, and the modules `survey` and `decision` have no package. Checked only with sample data on the released fs-starter 0.7.0. Open items: `CHECKLIST.md`. Design: [DESIGN.md](DESIGN.md).
+Version 0.0.4 (not tagged yet; working version, only lightly tested, may change) needs `fs-starter` 0.7.0 or newer. It opens a first window (survey list, one survey and its result) with sample data only: the block `detail` is not in the host's component contract yet, and the modules `survey` and `decision` have no package. Checked only with sample data on the released fs-starter 0.7.0. Open items: `CHECKLIST.md`. Design: [DESIGN.md](DESIGN.md).
