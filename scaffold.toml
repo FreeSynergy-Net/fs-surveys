@@ -19,7 +19,7 @@ id = "0xef72a1e22cf4d7d2"
 provides = []
 
 [ci]
-release = "e701f1c18eb55c68d5448cda6a2c41e3fbd703da"
+release = "99d3ae029baa22c18b3cda4dfa4ef7e51f455b17"
 
 # Module survey (repo fs-module-survey): questions, answers, ballot box, results.
 # Main head 30774af (no tag; forms file catalog/forms.json is on main).

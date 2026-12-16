@@ -9,7 +9,7 @@ Version = tag.
 
 ## Unreleased
 
-- (0.0.2) Version 0.0.2: working version, only lightly tested, may change. Needs fs-starter 0.7.0 or newer; the scaffold gets the `[contract]` and `[ci]` blocks and loses the misplaced `rev` lines and the library `tally` (a dependency of the module, not of the program); opens with sample data only (the survey and decision modules are libraries without a service yet). Written with the help of Claude (Anthropic).
+- (0.0.2) Version 0.0.2: working version, only lightly tested, may change. Needs fs-starter 0.7.0 or newer; the scaffold gets the `[contract]` and `[ci]` blocks and loses the misplaced `rev` lines and the library `tally` (a dependency of the module, not of the program); opens with sample data only, because the survey module has no package yet (the survey and decision modules are libraries without a service); checked with sample data on the released starter 0.7.0. Written with the help of Claude (Anthropic).
 
 - Interim `[[message]]` rows in the forms file so the window shows words, not keys (CHECKLIST.md has the card that removes them). Written with the help of Claude (Anthropic).
 
