@@ -22,16 +22,9 @@ provides = []
 release = "fad781c450785426de89849b8bf147caaa6f0428"
 
 # Module survey (repo fs-module-survey): questions, answers, ballot box, results.
-# Main head 30774af (no tag; forms file catalog/forms.json is on main).
+# Served by the module package of fs-module-survey (service fs-survey-service).
 [[module]]
 name = "survey"
-kind = "standard"
-version = "0.0.1"
-
-# Module decision (repo fs-module-decision): decision kinds, link to tasks.
-# Main head 19d113d.
-[[module]]
-name = "decision"
 kind = "standard"
 version = "0.0.1"
 

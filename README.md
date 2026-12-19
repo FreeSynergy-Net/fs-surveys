@@ -2,7 +2,7 @@
 
 fs-surveys is a **description package**: it holds no program code. It is the program for asking and deciding together. A survey collects answers to questions (feedback, registration, a date poll); a decision records what a group decided, by which kind and procedure. The work is done by the modules `survey` (repo `fs-module-survey`: questions, answers, ballot box, results), `decision` (repo `fs-module-decision`: decision kinds, link to tasks) and the counting lib `tally` (repo `fs-lib-tally`).
 
-- `scaffold.toml` - the blueprint: program `surveys`, the modules `survey` and `decision`, the lib `tally`.
+- `scaffold.toml` - the blueprint: program `surveys`, the module `survey` (the module `decision` is left out of the working version), the lib `tally`.
 - `texts/` - words (en, de).
 - Opens as `fs-surveys`.
 

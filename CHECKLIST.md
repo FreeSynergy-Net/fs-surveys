@@ -18,3 +18,7 @@ Program = description only (§12): forms, manifest, words, icon names, sample da
 - [ ] Sample data: point to the module's sample survey "Summer festival" (fs-module-survey catalog/sample.toml) once the host can seed from a module sample; not copied here.
 - [ ] Opens on the real host (16.12.2026) with `scope` on the three sources; two things are left out until the host can do them: the row-open action (an `[[action]]` needs a command; a row that opens a form has no word yet; owner: forms) and the block `detail` is not in the components contract (owner: components). Sample rows are the generator's, not surveys.
 - [ ] The `[[message]]` rows at the end of the forms file copy texts/*.mf2 so the window shows words, not keys (16.12.2026); delete them when the host reads the text objects of `texts/` (CUT-text-objects reader; owner: forms)
+- [ ] Bring `decision` back into scaffold.toml (module and forms) when fs-module-decision has a service, its `decision.*` keys (6 missing: record, link, unlink, delete, restore, purge) and forms (dropped for the working version 0.0.4).
+- [ ] Words still say "Surveys and decisions" (scaffold summary, packaging desktop entry and frontend metainfo are generated from it): change the summary and regenerate with fs-blueprint while `decision` is out.
+- [ ] Answering by others, anonymous answers and the designer (ds-4-participation of fs-module-survey) are out of the first release; the FULL review of the ballot box and the anonymity lanes comes before V1 (card in fs-module-survey).
+
