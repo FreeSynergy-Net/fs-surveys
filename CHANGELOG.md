@@ -10,6 +10,7 @@ Working version, only lightly tested, may change.
 - Only the creator sees and changes a survey. Answering by others, anonymous answers, the designer and decisions are not offered yet.
 - Until the person module brings the Marking and Delivery ports, every answer counts as an AI answer and no token is issued.
 - The module `decision` is dropped from the package for now (it is a library without a service and no form of this window uses it).
+- Floor: `starter_min` is 0.14.0 (the released starter that knows the survey keys); 0.7.0 would refuse the commands.
 
 - Release prep: `[ci].release` and the callers use the tool main fad781c4; the generated files (`.gitattributes`, check and windows callers) are regenerated and the `packaging/` files (desktop entry, frontend metainfo, layout) are added by the blueprint. No change of behaviour. Checked only with sample data on the released fs-starter 0.7.0 (the list shows placeholder rows and the block `detail` is refused by the host); not run against installed modules. Written with the help of Claude Sonnet 5.5 (Anthropic).
 

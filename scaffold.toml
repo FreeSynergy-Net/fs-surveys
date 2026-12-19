@@ -6,7 +6,7 @@ schema = 2
 [program]
 name = "surveys"
 version = "0.0.4"
-starter_min = "0.7.0"
+starter_min = "0.14.0"
 skeleton = "0.1.0"
 capability = "surveys"
 categories = ["Office", "Network"]
