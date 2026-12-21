@@ -42,3 +42,4 @@ Program = description only (§12): forms, manifest, words, icon names, sample da
 - [ ] 21.12. Surveys program fails on block detail · the surveys program fails on the block detail view in the local starter
 - [ ] 21.12. Surveys release blocked by contract block · The surveys release-prep branch cannot be tagged: block detail is missing from the contract and the survey module is only v0.0.1
 - [ ] 21.12. Survey program fs-surveys · Surveys are their own program; fs-forms stays the toolkit
+- [ ] 21.12. Survey program description · The skeleton is on main; the descriptions for the survey program landed; the designer and answer forms are open.
