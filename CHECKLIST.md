@@ -22,3 +22,23 @@ Program = description only (§12): forms, manifest, words, icon names, sample da
 - [ ] Words still say "Surveys and decisions" (scaffold summary, packaging desktop entry and frontend metainfo are generated from it): change the summary and regenerate with fs-blueprint while `decision` is out.
 - [ ] Answering by others, anonymous answers and the designer (ds-4-participation of fs-module-survey) are out of the first release; the FULL review of the ballot box and the anonymity lanes comes before V1 (card in fs-module-survey).
 
+- [ ] 21.12. Catalog description and release tool pin · the next catalog commit should say only you see your surveys; the release tool pin is an older commit (fad781c4) to repin when the repo is next touched
+- [ ] 21.12. Forms crates raise fs-objects from 0.1 to 0.2 · The forms crates still require fs-objects "0.1"; 0.2.0 is in the registry, so raise it
+- [ ] 21.12. fs-surveys becomes a description only · Part of the decisions and surveys cut.
+- [ ] 21.12. Full review of ballot box and anonymity before first full release (V1) · Answers are personal data; a working version is allowed; the full review of the ballot box and the anonymity lanes stays before first full release (V1)
+- [ ] 21.12. Module revisions in manifest · Module revisions in the manifest are comments today; they become real revisions once tagged
+- [ ] 21.12. Packaging and Windows smoke test for surveys · Packaging including the Windows installer smoke test; the program opens as its own command
+- [ ] 21.12. Question and decision kinds as registry objects · Question kinds and decision kinds as registry objects instead of enum chains; ballot shapes stay an enum of four
+- [ ] 21.12. README and summary out of date · README says sample data only and the summary says Surveys and decisions, which no longer describes the release
+- [ ] 21.12. Real building of surveys program · Surveys program needs real building; users have not tested it
+- [ ] 21.12. Real survey forms · Real forms for the surveys program: survey list, question designer, answer form, result view, decision list and date-poll grid; only after the two items above; no forms invented before
+- [ ] 21.12. Replace old decisions shell · The old decisions shell program has no code logic; mark it replaced by the surveys program and the decision module; delete old code only once the program has landed
+- [ ] 21.12. Sample data for surveys · One survey with all question kinds, one date poll, and one decision linked to a task, as data
+- [ ] 21.12. Survey first release scope · Only the creator sees and changes a survey; answering by others, anonymous answers, decision kinds and designer forms come later; release notes say so
+- [ ] 21.12. Survey program drops decision for first release · The survey program removes the decision module from its scaffold for the working version; back when the decision module has a service
+- [ ] 21.12. Survey release 0.0.2 and 0.0.3 · the 0.0.2 tag runs were red (stale inner pin); the 0.0.3 release waits for the row and a delta line; the caller pins move to the tool commit with the catalog lines (started)
+- [ ] 21.12. Surveys list and read · List and read of a survey; repo creation is a user step line
+- [ ] 21.12. Surveys program does not exist yet; contract surveys is only a draft · Blocker: surveys.capnp draft in fs-interfaces 1eb7daae lacks the appointment question type and free-busy
+- [ ] 21.12. Surveys program fails on block detail · the surveys program fails on the block detail view in the local starter
+- [ ] 21.12. Surveys release blocked by contract block · The surveys release-prep branch cannot be tagged: block detail is missing from the contract and the survey module is only v0.0.1
+- [ ] 21.12. Survey program fs-surveys · Surveys are their own program; fs-forms stays the toolkit
